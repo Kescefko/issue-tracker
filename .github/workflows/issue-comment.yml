@@ -42,3 +42,5 @@ jobs:
                   contentId: "${context.payload.issue.node_id}"
                 }) { item { id } }}
             `);
+
+            console.log(result.addProjectV2ItemById.item.id);
