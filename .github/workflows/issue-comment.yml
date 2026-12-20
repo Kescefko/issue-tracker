@@ -35,7 +35,7 @@ jobs:
         with:
           github-token: ${{ secrets.PROJECT_TOKEN }}
           script: |
-            await github.graphql(`
+            const result = await github.graphql(`
               mutation {
                 addProjectV2ItemById(input: {
                   projectId: "PVT_kwHOBLCUYs4BwgZu"
